@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los 20 de Priscila Luna</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: 'Poppins', sans-serif;
+            background: #0d0d0d;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* --- PANTALLA PRINCIPAL --- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            background: 
+                linear-gradient(rgba(13, 13, 13, 0.5), rgba(30, 10, 25, 0.85)),
+                url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 700px;
+            position: relative;
+            z-index: 2;
+            background: rgba(0, 0, 0, 0.55);
+            padding: 40px 30px;
+            border-radius: 30px;
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 215, 0, 0.25);
+        }
+
+        .hero h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 5.5rem;
+            color: #fff;
+            text-shadow: 0 0 10px #ffd700, 0 0 20px #ff6ea8;
+        }
+
+        .hero button {
+            margin-top: 35px;
+            padding: 18px 45px;
+            border: none;
+            border-radius: 40px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            background: linear-gradient(45deg, #ff6ea8, #ffd700, #ff6ea8);
+            background-size: 200% auto;
+            animation: latidoBoton 2s infinite;
+        }
+
+        @keyframes latidoBoton {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+            100% { transform: scale(1); }
+        }
+
+        /* --- SECCIÓN INVITACIÓN --- */
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(13, 13, 13, 0.75), rgba(35, 15, 30, 0.92));
+        }
+
+        .card {
+            max-width: 850px;
+            width: 100%;
+            background: rgba(20, 20, 20, 0.65);
+            backdrop-filter: blur(15px);
+            padding: 50px 30px;
+            border-radius: 35px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+
+        .age {
+            font-size: 5.5rem;
+            font-weight: 800;
+            background: linear-gradient(45deg, #ffd700, #ffb6c1, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .name {
+            font-family: 'Great Vibes', cursive;
+            font-size: 4.5rem;
+            text-shadow: 0 0 10px #ffb6c1;
+        }
+
+        .quote {
+            font-size: 1.15rem;
+            margin: 30px auto;
+            max-width: 600px;
+            font-style: italic;
+            color: #f0f0f0;
+        }
+
+        .toast-phrase {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.4rem;
+            color: #ffd700;
+            margin-bottom: 40px;
+        }
+
+        /* --- VIÑETAS CENTRADAS POR FILAS --- */
+        .details-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 20px;
+            align-items: center;
+        }
+
+        .details-row {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+            flex-wrap: wrap;
+        }
+
+        .detail-box {
+            background: rgba(30, 30, 30, 0.8);
+            padding: 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 215, 0, 0.15);
+            min-width: 200px;
+            flex: 1;
+            max-width: 300px;
+        }
+
+        .detail-box h3 {
+            color: #ffd700;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        /* --- CUENTA REGRESIVA --- */
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .time-box {
+            background: rgba(15, 15, 15, 0.85);
+            padding: 15px;
+            border-radius: 15px;
+            width: 85px;
+            border: 1px solid rgba(255, 110, 168, 0.3);
+        }
+
+        .time-box span {
+            display: block;
+            font-size: 1.8rem;
+            color: #ffd700;
+        }
+
+        /* --- BOTONES --- */
+        .buttons {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 40px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .whatsapp { background: #25D366; color: white; }
+        .maps { background: linear-gradient(45deg, #ffd700, #ffb6c1); color: black; }
+
+        /* --- FOOTER RESALTADO --- */
+        footer {
+            padding: 60px 20px;
+            text-align: center;
+            background: #090909;
+            border-top: 1px solid rgba(255, 215, 0, 0.15);
+        }
+
+        footer h3 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.8rem;
+            color: #ffb6c1;
+            margin-bottom: 10px;
+        }
+
+        .highlight-footer {
+            font-size: 1.3rem;
+            color: #ffd700;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+            display: block;
+            margin-top: 15px;
+        }
+
+        @media(max-width:600px){
+            .hero h1 { font-size: 3.5rem; }
+            .name { font-size: 3rem; }
+            .age { font-size: 4rem; }
+            .detail-box { width: 100%; max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <audio id="music" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Priscila Luna</h1>
+            <h2>MIS 20 AÑOS</h2>
+            <button onclick="openInvitation()">Abrir Invitación 🍾</button>
+        </div>
+    </section>
+
+    <section class="section" id="invitation" style="display:none;">
+        <div class="card">
+            <div class="age">MIS 20 AÑOS</div>
+            <div class="name">Priscila Luna</div>
+
+            <p class="quote">
+                "La vida se disfruta más cuando se comparte con las personas que hacen cada momento inolvidable."
+            </p>
+            
+            <div class="toast-phrase">¡Preparen las copas para brindar juntos! 🥂✨</div>
+
+            <!-- VIÑETAS ORGANIZADAS Y CENTRADAS -->
+            <div class="details-container">
+                <!-- Primera Fila: Fecha y Hora -->
+                <div class="details-row">
+                    <div class="detail-box">
+                        <h3>📅 Fecha</h3>
+                        <p>2 de Junio de 2026</p>
+                    </div>
+                    <div class="detail-box">
+                        <h3>🕣 Hora</h3>
+                        <p>20:30 hs</p>
+                    </div>
+                </div>
+                <!-- Segunda Fila: Lugar y Dirección -->
+                <div class="details-row">
+                    <div class="detail-box">
+                        <h3>📍 Lugar</h3>
+                        <p>La Pituca de Boedo</p>
+                    </div>
+                    <div class="detail-box">
+                        <h3>📌 Dirección</h3>
+                        <p>Inclán 3901</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="countdown">
+                <div class="time-box"><span id="days">0</span>Días</div>
+                <div class="time-box"><span id="hours">0</span>Hrs</div>
+                <div class="time-box"><span id="minutes">0</span>Min</div>
+                <div class="time-box"><span id="seconds">0</span>Seg</div>
+            </div>
+
+            <div class="buttons">
+                <a class="btn whatsapp" href="https://wa.me/5491136386078?text=Hola%20Priscila,%20confirmo%20mi%20asistencia%20🎉" target="_blank">
+                    Confirmar asistencia
+                </a>
+                <a class="btn maps" href="https://maps.google.com/?q=Inclan+3901+Buenos+Aires" target="_blank">
+                    Ver ubicación
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h3>¡Cuento con tu presencia! ❤️</h3>
+        <!-- FRASE FINAL RESALTADA -->
+        <span class="highlight-footer">Una noche especial para celebrar juntos.</span>
+    </footer>
+
+    <script>
+        function openInvitation(){
+            document.querySelector('.hero').style.display = 'none';
+            document.getElementById('invitation').style.display = 'flex';
+            const audio = document.getElementById('music');
+            audio.play().catch(e => console.log("Audio waiting for user"));
+        }
+
+        const targetDate = new Date("June 2, 2026 20:30:00").getTime();
+        setInterval(function(){
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+            if (distance < 0) return;
+            document.getElementById("days").innerHTML = Math.floor(distance / (1000 * 60 * 60 * 24));
+            document.getElementById("hours").innerHTML = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            document.getElementById("minutes").innerHTML = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            document.getElementById("seconds").innerHTML = Math.floor((distance % (1000 * 60)) / 1000);
+        }, 1000);
+    </script>
+</body>
+</html>
